@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Voting System</title>
+
+    <style>
+        /* Body */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* 🔵 Navbar */
+        .navbar {
+            background: #1565c0;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .navbar h2 {
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: #1565c0;
+        }
+
+        p {
+            color: #555;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background: #1565c0;
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0d47a1;
+        }
+
+        /* Cards */
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #1565c0;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 🔵 Navbar -->
+    <div class="navbar">
+        <h2>Online Voting</h2>
+        <div>
+
+            <a href="/login/">Login</a>
+            <a href="/register/">Register</a>
+        </div>
+    </div>
+
+    <!-- Main Section -->
+    <div class="container">
+        <h1>Welcome to Online Voting System</h1>
+        <p>Secure & Easy Way to Vote Online</p>
+
+        <a href="/login/" class="btn">Login</a>
+        <a href="/register/" class="btn">Register</a>
+
+        <!-- Cards -->
+        <div class="card-container">
+
+            <div class="card">
+                <h3>🔐 Secure Voting</h3>
+                <p>End-to-end encryption ensures safety</p>
+            </div>
+
+            <div class="card">
+                <h3>🌍 Easy Access</h3>
+                <p>Vote from anywhere anytime</p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ Fast Results</h3>
+                <p>Instant vote counting system</p>
+            </div>
+
+            <div class="card">
+                <h3>✅ One Vote</h3>
+                <p>Each user can vote only once</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

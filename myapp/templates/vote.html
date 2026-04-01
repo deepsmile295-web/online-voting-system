@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Online Voting System</title>
+{%load static%}
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Cast Your Vote</h2>
+
+{% if message %}
+<p style="color:red">{{ message }}</p>
+{% endif %}
+
+<form method="POST">
+    {% csrf_token %}
+
+    {% if candidates %}
+        {% for candidate in candidates %}
+        <label>
+            <input type="radio" name="candidate" value="{{ candidate.id }}">
+            {{ candidate.name }} ({{ candidate.party }})
+        </label><br>
+        {% endfor %}
+    {% else %}
+        <p>No candidates available at the moment.</p>
+    {% endif %}
+
+    <br>
+    <button type="submit">Submit Vote</button>
+</form>
+
+<br>
+<a href="/dashboard/">Back to Dashboard</a>
+
+</body>
+</html>

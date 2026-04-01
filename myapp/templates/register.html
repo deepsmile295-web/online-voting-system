@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+{%load static%}
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Voter Registration</h2>
+
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="username" placeholder="Enter Name" required>
+    <input type="text" name="phone" placeholder="Enter Phone" required>
+    <input type="password" name="password" placeholder="Enter Password" required>
+    <button type="submit">Register</button>
+</form>
+
+{% if error %}
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+<a href="/login/">Already have an account? Login</a>
+
+</div>
+
+</body>
+</html>
